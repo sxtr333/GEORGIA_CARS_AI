@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+data/*
+!data/.gitkeep
+*.db
+*.log
+REAME.CHEK
+facebook_state.json
+*.json.bak
